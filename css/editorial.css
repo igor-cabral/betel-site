@@ -264,3 +264,21 @@
 @media (max-width:760px){
   .vs-hero::before{background:linear-gradient(0deg,rgba(18,22,30,.94) 0%,rgba(18,22,30,.7) 45%,rgba(18,22,30,.45) 100%)}
 }
+
+/* ---------- Comparativo (home) ---------- */
+.vs .compare tbody th{position:static;white-space:nowrap}
+.vs .compare table{min-width:620px}
+.vs .compare tr[hidden],.vs .compare[hidden],.cmp-empty[hidden]{display:none}
+.cmp-pick{margin:0 0 1.6rem}
+.cmp-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.6rem 1.4rem;margin-bottom:.9rem}
+.cmp-lab{margin:0;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dark)}
+.cmp-tools{display:flex;gap:1.2rem}
+.cmp-act{appearance:none;background:none;border:0;padding:0;font:inherit;font-size:.88rem;color:var(--graph);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cmp-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.cmp-chip{appearance:none;font:inherit;font-size:.92rem;padding:.55rem 1rem;border:1px solid var(--graph);background:transparent;color:var(--graph);cursor:pointer;transition:background .2s,color .2s}
+.cmp-chip:hover{background:rgba(28,32,39,.08)}
+.cmp-chip[aria-pressed="true"]{background:var(--graph);color:#fff}
+.cmp-chip:focus-visible,.cmp-act:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.cmp-empty{padding:2rem 0;color:var(--muted);border-top:1px solid var(--graph);margin:0}
+@media (max-width:640px){.vs .compare table{min-width:0}.vs .compare th,.vs .compare td{padding:.8rem .7rem .8rem 0;font-size:.88rem}.vs .compare tbody th{font-size:1.05rem;white-space:normal;width:26%}}
+@media (max-width:640px){.vs .compare table{table-layout:fixed;width:100%}.vs .compare tbody th{width:24%;font-size:.95rem;padding-right:.4rem}.vs .compare th,.vs .compare td{padding:.8rem .45rem .8rem 0;font-size:.8rem;overflow-wrap:anywhere}.vs .compare thead th{font-size:.6rem;letter-spacing:.1em}}
