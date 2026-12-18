@@ -8,9 +8,12 @@ Site institucional estático (HTML + CSS + JavaScript puro). **Não precisa inst
 
 Funciona offline: fontes, imagens e scripts estão dentro da pasta.
 
+## Antes de publicar
+Rode `./definir-dominio.sh https://www.SEU-DOMINIO.com.br` (ou troque `https://SEU-DOMINIO.com.br` nos `.html`) para que o preview de WhatsApp/redes e o canonical usem o domínio real. As imagens de compartilhamento ficam em `img/og/` (JPG 1200x630); as demais imagens do site estão em WebP.
+
 ## Estrutura
 ```
-index.html                    Início: hero, projetos, comparativo, sobre, Garten, realizados, permuta, contato
+index.html                    Início: hero, projetos, comparativo, sobre, Garden, realizados, permuta, contato
 palazzo-di-fatima.html        Página do Palazzo Di Fatima Residence
 portal-de-paranagua.html      Página do Residencial Portal de Paranaguá
 vivendas-do-sul.html          Página do Residencial Vivendas do Sul

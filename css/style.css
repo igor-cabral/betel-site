@@ -193,7 +193,7 @@ main{overflow-x:clip}
 .for p{margin:0;color:#b4bfdb;font-size:.95rem}
 @media (max-width:760px){.for{grid-template-columns:1fr}.for>div,.for>div+div{padding:1.4rem 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.16)}}
 
-/* Garten */
+/* Garden */
 .split{display:grid;grid-template-columns:6fr 5fr;gap:clamp(2rem,6vw,6rem);align-items:center}
 .split.rev{grid-template-columns:5fr 6fr}
 .split .imgbox{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--navy)}
@@ -338,11 +338,12 @@ main{overflow-x:clip}
 .logo-box{background:#fff;display:inline-block;padding:.5rem .8rem;margin-bottom:1rem}
 .logo-box img{height:40px;width:auto}
 .site-footer .legal{border-top:1px solid rgba(255,255,255,.14);margin-top:2.6rem;padding-top:1.4rem;font-size:.8rem}
+.site-footer .legal .credit{font-size:.92rem}
 .site-footer .legal p{margin:0 0 .6rem}
 .credit{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
 .credit a{display:inline-flex;align-items:center;opacity:.85;transition:opacity .2s,transform .2s}
 .credit a:hover{opacity:1;transform:translateY(-1px)}
-.credit img{height:22px;width:auto}
+.credit img{height:28px;width:auto}
 .credit span{font-weight:700;color:#fff;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
 
 /* Barra de contato mobile (discreta) */
@@ -435,10 +436,10 @@ form[aria-busy="true"] .btn[disabled]::after{content:"…"}
 .status .diag{display:block;margin-top:.7rem;font-size:.75rem;opacity:.75}
 
 /* ===== Marca d'água da Betel no bloco que revela as imagens, e colmeia de fundo ===== */
-.imr::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:url(../img/betel-marca-branca.png) center/64% auto no-repeat;opacity:.4}
+.imr::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:url(../img/betel-marca-branca.webp) center/64% auto no-repeat;opacity:.4}
 .imr{position:relative}
 .imr>img{position:relative;z-index:1}
-.plan.imr::before{background-image:url(../img/betel-marca-azul.png);opacity:.16}
+.plan.imr::before{background-image:url(../img/betel-marca-azul.webp);opacity:.16}
 @media (prefers-reduced-motion:no-preference){
   /* o azul com a marca aparece primeiro; a imagem desce por cima dele logo em seguida (só o recorte tem atraso; o zoom do hover não) */
   .anim .imr img{transition:clip-path 1.3s var(--ease) .4s,transform 1.6s var(--ease)}
@@ -448,10 +449,10 @@ form[aria-busy="true"] .btn[disabled]::after{content:"…"}
 .colmeia-bg::after{content:"";position:absolute;z-index:0;pointer-events:none;width:clamp(320px,46vw,660px);aspect-ratio:900/794;background:var(--colmeia) center/contain no-repeat;opacity:var(--colmeia-o,.12)}
 .colmeia-bl::after{left:-9%;bottom:-16%}
 .colmeia-tr::after{right:-9%;top:-16%}
-.dark.colmeia-bg{--colmeia:url(../img/colmeia-branca.png);--colmeia-o:.09}
-.deep.colmeia-bg{--colmeia:url(../img/colmeia-dourada.png);--colmeia-o:.14}
-.gold-bg.colmeia-bg{--colmeia:url(../img/colmeia-azul.png);--colmeia-o:.14}
-.white.colmeia-bg{--colmeia:url(../img/colmeia-azul.png);--colmeia-o:.06}
+.dark.colmeia-bg{--colmeia:url(../img/colmeia-branca.webp);--colmeia-o:.09}
+.deep.colmeia-bg{--colmeia:url(../img/colmeia-dourada.webp);--colmeia-o:.14}
+.gold-bg.colmeia-bg{--colmeia:url(../img/colmeia-azul.webp);--colmeia-o:.14}
+.white.colmeia-bg{--colmeia:url(../img/colmeia-azul.webp);--colmeia-o:.06}
 @media (prefers-reduced-motion:no-preference){
   .anim .colmeia-bg::after{opacity:0;transform:scale(.9) rotate(-5deg);transition:opacity 1.8s var(--ease),transform 2.4s var(--ease)}
   .anim .colmeia-bg.in::after{opacity:var(--colmeia-o,.12);transform:none}
@@ -467,7 +468,7 @@ form[aria-busy="true"] .btn[disabled]::after{content:"…"}
 @media (max-width:900px){.hero-hex{width:86vw;right:-34%;top:3%;--hx:.14}}
 .site-footer{position:relative;overflow:hidden}
 .site-footer>.wrap{position:relative;z-index:1}
-.site-footer::before{content:"";position:absolute;right:-5%;bottom:-14%;width:min(86vw,1100px);aspect-ratio:1400/305;background:url(../img/betel-marca-branca.png) center/contain no-repeat;opacity:.07;pointer-events:none}
+.site-footer::before{content:"";position:absolute;right:-5%;bottom:-14%;width:min(86vw,1100px);aspect-ratio:1400/305;background:url(../img/betel-marca-branca.webp) center/contain no-repeat;opacity:.07;pointer-events:none}
 .site-footer .tagline{font-family:var(--serif);font-size:1.35rem;color:var(--gold);margin:0 0 .6rem}
 
 /* ===== Hero que reage aos projetos ===== */
@@ -487,7 +488,7 @@ form[aria-busy="true"] .btn[disabled]::after{content:"…"}
 
 /* ===== Transição entre páginas: curtain com a marca (funciona em todos os navegadores) ===== */
 .curtain{position:fixed;inset:0;z-index:300;display:grid;place-items:center;align-content:center;gap:1.4rem;background:var(--navy-deep);background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:72px 72px;visibility:hidden;transform:translateY(100%);pointer-events:none;will-change:transform;overflow:hidden}
-.curtain::before{content:"";position:absolute;right:-8%;bottom:-18%;width:min(70vw,640px);aspect-ratio:900/794;background:url(../img/colmeia-dourada.png) center/contain no-repeat;opacity:.16}
+.curtain::before{content:"";position:absolute;right:-8%;bottom:-18%;width:min(70vw,640px);aspect-ratio:900/794;background:url(../img/colmeia-dourada.webp) center/contain no-repeat;opacity:.16}
 .curtain img{position:relative;width:min(74vw,640px);height:auto;filter:drop-shadow(0 0 .7px #fff) drop-shadow(0 0 .7px #fff)}
 .curtain i{position:relative;display:block;width:min(38vw,240px);height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left}
 .curtain.go{visibility:visible;pointer-events:all;animation:curtain-in .42s cubic-bezier(.7,0,.2,1) both}
@@ -594,3 +595,22 @@ address{font-style:normal}
 
 /* título não passa por baixo do selo do empreendimento */
 @media (min-width:761px){.hero-selo + .p-hero-grid h1{max-width:min(11em,calc(100% - 210px));font-size:clamp(2.4rem,5.6vw,5.4rem)}}
+
+/* Galeria (Vivendas do Sul) */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.g-item{margin:0;position:relative;overflow:hidden;background:var(--navy);aspect-ratio:4/3;border-radius:3px}
+.g-item.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.g-item img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .7s var(--ease)}
+.g-item:hover img{transform:scale(1.04)}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem .9rem .75rem;font-size:.85rem;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(6,18,48,.82));pointer-events:none}
+@media (max-width:760px){.gal{grid-template-columns:repeat(2,1fr);gap:.6rem}.g-item.big{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.g-item figcaption{font-size:.75rem;padding:1.6rem .6rem .5rem}}
+
+/* Localização: distâncias e mapa */
+.dist{list-style:none;margin:0 0 .4rem;padding:0;display:grid}
+.dist li{display:grid;grid-template-columns:minmax(7.5rem,9rem) 1fr auto;gap:.2rem 1rem;align-items:baseline;padding:.75rem 0;border-bottom:1px solid rgba(11,31,75,.14)}
+.dist .k{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark)}
+.dist .v{color:var(--navy);font-weight:500}
+.dist .m{font-family:'Fraunces',serif;font-size:1.15rem;color:var(--navy);white-space:nowrap}
+.map-embed{margin-top:2.4rem;border:3px solid var(--gold);border-radius:4px 34px 4px 4px;overflow:hidden;background:#e8ecf5;aspect-ratio:16/7}
+.map-embed iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:760px){.dist li{grid-template-columns:1fr auto}.dist .k{grid-column:1/-1}.map-embed{aspect-ratio:4/5}}
