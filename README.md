@@ -13,7 +13,7 @@ Rode `./definir-dominio.sh https://www.SEU-DOMINIO.com.br` (ou troque `https://S
 
 ## Estrutura
 ```
-index.html                    Início: hero, projetos, comparativo, sobre, Garden, realizados, permuta, contato
+index.html                    Início: hero, projetos, comparativo, sobre, Garten, realizados, permuta, contato
 palazzo-di-fatima.html        Página do Palazzo Di Fatima Residence
 portal-de-paranagua.html      Página do Residencial Portal de Paranaguá
 vivendas-do-sul.html          Página do Residencial Vivendas do Sul

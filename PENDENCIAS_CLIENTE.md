@@ -5,7 +5,7 @@
 - [ ] **Vivendas do Sul, metragem do AP 101:** a planta e a apresentação trazem **28,81 m²**; a tabela interna traz 29,81. O site usa 28,81 (faixa de 28,81 a 36,38 m²).
 - [ ] **Portal de Paranaguá, medidores:** o documento diz "luz, água e gás"; a apresentação diz "água e luz". O site usa "luz, água e gás".
 - [ ] **Portal de Paranaguá, estilo da fachada:** o texto principal diz "estilo contemporâneo"; um comentário no documento diz "clássico e contemporâneo". O site usa "clássico e contemporâneo".
-- [ ] **Garden:** Palazzo = todos os 5 apartamentos do térreo; Portal = apartamentos 102, 103 e 104; Vivendas = 102 e 103 (conforme as tabelas e o documento). A frase "térreos 02, 03, 04" do documento foi aplicada ao Portal. Confirmar.
+- [ ] **Garten:** Palazzo = todos os 5 apartamentos do térreo; Portal = apartamentos 102, 103 e 104; Vivendas = 102 e 103 (conforme as tabelas e o documento). A frase "térreos 02, 03, 04" do documento foi aplicada ao Portal. Confirmar.
 - [ ] **"Logo na página inicial do empreendimento":** interpretamos como o **selo de cada empreendimento** no topo da página. Confirmar se era isso.
 - [ ] **"Remover a frase em azul":** removida a frase "Ideal para investidores e para quem busca independência..." da página do Portal.
 - [ ] **Afirmações comparativas e de valorização** pedidas no documento ("pagando menos do que um aluguel", "bairro nobre", "bairros de ampla expansão e valorização") estão no site. Confirmar que a Betel consegue comprovar e que o jurídico aprova.
@@ -18,7 +18,7 @@
 Os textos desta versão foram reescritos a partir do PDF, mas **precisam de aprovação da Betel** antes de publicar:
 - [ ] Título do hero: "Seu apartamento em Joinville, com o dia a dia por perto." (proposta, não é slogan oficial).
 - [ ] Seção "Sobre": os três perfis (sair do aluguel / morar no que é seu / investir) vêm do PDF, mas as frases de apoio são nossas.
-- [ ] "Nos três empreendimentos, as unidades térreas são Garden" (baseado na página de pré-lançamentos do PDF).
+- [ ] "Nos três empreendimentos, as unidades térreas são Garten" (baseado na página de pré-lançamentos do PDF).
 - [ ] Permuta: texto e os dois passos ("envie a localização e as características"; "a equipe retorna para conversar") são propostos. Qual é o processo real e quem atende?
 - [ ] Mensagens de WhatsApp pré-preenchidas em cada botão.
 
@@ -42,8 +42,8 @@ Os textos desta versão foram reescritos a partir do PDF, mas **precisam de apro
 Material recebido (renders, plantas, elevações, moodboard e quadro de áreas do projeto arquitetônico) já está no site.
 - [ ] Confirmar as áreas por final (43,85 / 33,65 / 33,34 / 33,34 / 37,38 m²) e o total de 20 apartamentos (16 de 1 dormitório e 4 de 2 dormitórios), tirados do quadro de áreas do projeto (ARQ 1/2). São áreas do projeto, não necessariamente a área privativa de venda.
 - [ ] Confirmar "preparação para ar-condicionado, placas solares e abastecimento de veículos elétricos", medidores individuais e acessos digitais.
-- [ ] Planta humanizada: confirmar que representa o pavimento tipo e se há planta específica do térreo com o giardino de cada unidade Garden.
-- [ ] Foto do ambiente Garden: a única disponível tem ~580 px (veio do PDF); enviar a original em alta resolução.
+- [ ] Planta humanizada: confirmar que representa o pavimento tipo e se há planta específica do térreo com o giardino de cada unidade Garten.
+- [ ] Foto do ambiente Garten: a única disponível tem ~580 px (veio do PDF); enviar a original em alta resolução.
 - [ ] Os desenhos técnicos (PDFs ARQ) não foram publicados. Usar croqui e elevações é OK?
 - [ ] O carimbo do projeto traz "Incorporadora Betel Ltda" e um CNPJ. Confirmar a razão social e o CNPJ para o rodapé (não foi publicado).
 
